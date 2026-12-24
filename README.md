@@ -67,12 +67,6 @@ latexmk -C
 - `biber` (ships with the distributions above)
 - Standard packages: `amsmath`, `amssymb`, `amsthm`, `biblatex`, `hyperref`, plus any listed in the preamble of `main.tex`
 
-### Troubleshooting
-
-- **Citations show as `[?]`:** run `biber` after the first `pdflatex` pass, then `pdflatex` twice more.
-- **`biber` version mismatch error:** your `biber` and `biblatex` versions must match; update both from your TeX distribution.
-- **Stale page numbers or table of contents:** delete the `.aux`, `.toc` and `.bbl` files and rebuild.
-
 ## Bibliography
 
 References are kept in `references.bib` and rendered with biblatex. To add a source, append a BibTeX entry to that file and cite it with `\cite{key}` or `\textcite{key}`.
