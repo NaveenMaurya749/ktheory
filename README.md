@@ -69,4 +69,4 @@ latexmk -C
 
 ## Bibliography
 
-References are kept in `references.bib` and rendered with biblatex. To add a source, append a BibTeX entry to that file and cite it with `\cite{key}` or `\textcite{key}`.
+References are kept in `references.bib` and rendered with biblatex.
